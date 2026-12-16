@@ -1,6 +1,6 @@
-# Event-Driven Self-Healing on AWS
+# Event-Driven Service Recovery with CloudWatch and Systems Manager
 
-[![Event-Driven Self-Healing on AWS](docs/diagrams/architecture.png)](docs/diagrams/architecture.svg)
+[![Event-Driven Service Recovery with CloudWatch and Systems Manager](docs/diagrams/architecture.png)](docs/diagrams/architecture.svg)
 
 [View SVG](docs/diagrams/architecture.svg) · [Download PNG](docs/diagrams/architecture.png) · [Edit in draw.io](docs/diagrams/architecture.drawio)
 
